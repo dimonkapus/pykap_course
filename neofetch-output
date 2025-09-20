@@ -1,0 +1,68 @@
+
+Host Name:                     LAPTOP-S8ELGGA6
+OS Name:                       Microsoft Windows 11 Home
+OS Version:                    10.0.26100 N/A Build 26100
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              dimonkapus@gmail.com
+Registered Organization:       N/A
+Product ID:                    00342-21974-90016-AAOEM
+Original Install Date:         28.07.2025, 17:11:01
+System Boot Time:              19.09.2025, 13:16:06
+System Manufacturer:           ASUSTeK COMPUTER INC.
+System Model:                  ASUS TUF Gaming F17 FX706HC_FX706HC
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: Intel64 Family 6 Model 141 Stepping 1 GenuineIntel ~2688 Mhz
+BIOS Version:                  American Megatrends International, LLC. FX706HC.315, 30.07.2024
+Windows Directory:             C:\WINDOWS
+System Directory:              C:\WINDOWS\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-gb;English (United Kingdom)
+Input Locale:                  en-gb;English (United Kingdom)
+Time Zone:                     (UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius
+Total Physical Memory:         16ÿ107 MB
+Available Physical Memory:     3ÿ664 MB
+Virtual Memory: Max Size:      33ÿ515 MB
+Virtual Memory: Available:     10ÿ089 MB
+Virtual Memory: In Use:        23ÿ426 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\LAPTOP-S8ELGGA6
+Hotfix(s):                     3 Hotfix(s) Installed.
+                               [01]: KB5064401
+                               [02]: KB5065426
+                               [03]: KB5064531
+Network Card(s):               3 NIC(s) Installed.
+                               [01]: Realtek PCIe GbE Family Controller
+                                     Connection Name: Ethernet
+                                     Status:          Media disconnected
+                               [02]: MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+                                     Connection Name: WiFi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.0.1
+                                     IP address(es)
+                                     [01]: 192.168.0.105
+                                     [02]: fe80::9896:3ac9:1fb2:c746
+                               [03]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                                     APIC Virtualization
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
